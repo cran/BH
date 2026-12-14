@@ -1,3 +1,29 @@
+2026-12-12  Dirk Eddelbuettel  <edd@debian.org>
+
+	* DESCRIPTION (Version, Date):  Release 1.93.0-1
+
+	* inst/include/boost/*: Upgraded to Boost 1.93.0 release today
+
+	* local/scripts/CreateBoost.sh: Updated for 1.93.0, adding
+	callable_traits and stl_interfaces per issue #112
+
+	* local/patches/bh_1.90.3-0.patch: Added new single patch file for
+	usual 'diagnostic ignored', filename length a one-off zeta.hpp patch
+
+	* README.md: Update list of included packages
+	* DESCRIPTION: Idem
+
+	* README.md: Remove mention on r-forge which is retired
+
+2026-11-26  Dirk Eddelbuettel  <edd@debian.org>
+
+	* local/scripts/CreateBoost.sh: Prepare new release to add packages
+	callable_traits and stl_interfaces as requested in issue #112
+
+2026-07-15  Dirk Eddelbuettel  <edd@debian.org>
+
+	* .github/workflows/ci.yaml: Switch to actions/checkout@v7
+
 2025-12-13  Dirk Eddelbuettel  <edd@debian.org>
 
 	* DESCRIPTION (Version, Date):  Release 1.90.0-1
